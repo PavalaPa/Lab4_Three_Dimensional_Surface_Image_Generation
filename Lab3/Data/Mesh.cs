@@ -5,5 +5,5 @@ using OpenTK.Mathematics;
 
 namespace Lab3.Data
 {
-    sealed record Mesh(List<Triangle> Triangles);
+    //sealed record Mesh(List<Triangle> Triangles);
 }
